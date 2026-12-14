@@ -11,3 +11,7 @@ LOCAL_PATH := device/samsung/j5xnlte
 
 # Common overlay
 DEVICE_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay
+
+# J510FN extras
+PRODUCT_PACKAGES += Email Exchange2 Recorder Calendar Gallery2 DeskClock Contacts Dialer Messaging ExactCalculator Jelly Eleven
+PRODUCT_PROPERTY_OVERRIDES += persist.sys.timezone=Europe/Paris ro.config.zram.enabled=true
