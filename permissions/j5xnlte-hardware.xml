@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<permissions>
+    <!-- no magnetometer on the J5 2016 -->
+    <unavailable-feature name="android.hardware.sensor.compass" />
+</permissions>
